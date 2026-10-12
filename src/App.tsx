@@ -1,14 +1,18 @@
+import Navbar from "./components/Navbar";
+import { Button } from "./components/Button";
+
 function App() {
   return (
     <>
+      <Navbar />
       <section className="px-10">
-        <div className="max-w-5xl m-auto py-28">
+        <div className="max-w-7xl m-auto py-28">
           <div className="grid gird-flow-col grid-cols-2 gap-16">
             <div className="text-white">
               <div className="mb-12">
                 <p className="text-sm">About Me</p>
               </div>
-              <h1 className="mb-4">{"Hi, I'm Michael!"}</h1>
+              <h1 className="mb-4">{"Hello, I'm Michael!"}</h1>
               <h2 className="mt-6 text-green-500">Software Developer</h2>
               <div className="flex gap-1 text-xs items-center mb-6">
                 <div>
@@ -18,9 +22,10 @@ function App() {
               </div>
               <p>
                 {
-                  "I'm a software engineer with experience building modern web applications using React, JavaScript/TypeScript, frontend technologies, frontend technologies, and backend/database technologies."
+                  "I'm a software engineer with experience building modern web applications using React, JavaScript/TypeScript, frontend technologies, and backend/database technologies."
                 }
               </p>
+              <Button>Contact</Button>
             </div>
             <div>Insert image here</div>
           </div>

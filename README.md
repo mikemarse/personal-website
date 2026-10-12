@@ -8,3 +8,4 @@
 - [ ] Skills
 - [ ] Showcase github
 - [ ] Contact (No form, just link to email)
+- [ ] Arrow button that scrolls to top
